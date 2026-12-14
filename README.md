@@ -37,6 +37,7 @@ python main.py
 | `main.py` | Menú principal |
 | `flappy.py, pesca.py, invasores.py, simon.py` | Un fichero por juego |
 | `ABRE ESTO.ipynb` | Guía del proyecto: cómo se juega y qué procesado de audio usa cada juego |
+| `docs/` | Imagen de cabecera, montada con los fondos de los juegos |
 
 ---
 
